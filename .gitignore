@@ -1,0 +1,13 @@
+# Ignore data folder
+data/
+
+# Ignore Python virtual environment
+venv/
+
+# Optional: Ignore all __pycache__ folders
+__pycache__/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints
+
+.DS_Store
